@@ -1,5 +1,6 @@
 from pathlib import Path
 
+# A 2030 prediction about a smart fridge that judges leftovers but still lets me eat cake at 2 a.m. for morale.
 SENTENCE = "By 2030, my smart fridge will judge my leftovers, order kale, and still let me eat cake at 2 a.m. for morale."
 
 

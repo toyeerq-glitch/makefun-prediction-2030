@@ -4,4 +4,4 @@
 
 # Prediction 2030
 
-By 2030, my smart fridge will judge my leftovers, order kale, and still let me eat cake at 2 a.m. for morale.
+A smart fridge with strong opinions, a kale habit, and one very important late-night cake exception.
